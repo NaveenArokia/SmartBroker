@@ -154,7 +154,7 @@ def train_model(data):
 model, encoders = train_model(df)
 
 # --- UI HEADER ---
-st.markdown("<h1 style='text-align:center;'>Smart Broker AI Rent Predictor</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align:center;'>Mumbai House Rent Prediction</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align:center; color:#555;'>Visualizing Market Intensity & AI-Driven Rent Estimation</p>", unsafe_allow_html=True)
 st.write("---")
 
