@@ -9,8 +9,7 @@ from sklearn.preprocessing import LabelEncoder
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(
-    page_title="Mumbai Rent Pro | AI & Heatmap",
-    page_icon="🏙️",
+    page_title="Smart Broker | AI & Heatmap",
     layout="wide"
 )
 
@@ -155,7 +154,7 @@ def train_model(data):
 model, encoders = train_model(df)
 
 # --- UI HEADER ---
-st.markdown("<h1 style='text-align:center;'>🏙️ Mumbai Real Estate AI Predictor</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align:center;'>Smart Broker AI Rent Predictor</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align:center; color:#555;'>Visualizing Market Intensity & AI-Driven Rent Estimation</p>", unsafe_allow_html=True)
 st.write("---")
 
@@ -177,8 +176,8 @@ with col_inputs:
         
         # Room Details
         c3, c4, c5 = st.columns(3)
-        with c3: beds_in = st.number_input("🛏️ BHK", 0.5, 10.0, 2.0, step=0.5)
-        with c4: baths_in = st.number_input("🚿 Baths", 1, 8, 2)
+        with c3: beds_in = st.number_input("🛏️ BHK", 0, 10.0, 2.0, step=1)
+        with c4: baths_in = st.number_input("🚿 Baths", 1, 5, 2)
         with c5: park_in = st.number_input("🚗 Parking", 0, 4, 1)
 
     st.write(" ")
