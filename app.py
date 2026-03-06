@@ -176,8 +176,8 @@ with col_inputs:
         
         # Room Details
         c3, c4, c5 = st.columns(3)
-        with c3: beds_in = st.number_input("🛏️ BHK", 0, 10.0, 2.0, step=1)
-        with c4: baths_in = st.number_input("🚿 Baths", 1, 5, 2)
+        with c3: beds_in = st.number_input("🛏️ BHK", 0.5, 10.0, 2.0, step=0.5)
+        with c4: baths_in = st.number_input("🚿 Baths", 1, 8, 2)
         with c5: park_in = st.number_input("🚗 Parking", 0, 4, 1)
 
     st.write(" ")
